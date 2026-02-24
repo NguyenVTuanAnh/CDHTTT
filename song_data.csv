@@ -1,0 +1,201 @@
+song_id,title,Release,Artist_name,year
+1,Easy On Me,Jordi,Maroon 5,2021
+2,Hymn for the Weekend,Equals,Ed Sheeran,2021
+3,Good Days,25,Adele,2015
+4,Girls Like You,Midnights,Taylor Swift,2022
+5,Break My Heart,24K Magic,Bruno Mars,2016
+6,Vampire,Un Verano Sin Ti,Bad Bunny,2022
+7,What About Us,Future Nostalgia,Dua Lipa,2020
+8,Flowers,When We All Fall Asleep,Billie Eilish,2019
+9,Levitating,When We All Fall Asleep,Billie Eilish,2019
+10,Cruel Summer,Divide,Ed Sheeran,2017
+11,Woman,After Hours,The Weeknd,2020
+12,Calm Down,Future Nostalgia,Dua Lipa,2020
+13,Nobody Gets Me,Divide,Ed Sheeran,2017
+14,Good 4 U,Harry's House,Harry Styles,2022
+15,Ocean Eyes,Hollywood's Bleeding,Post Malone,2019
+16,Need to Know,"Honestly, Nevermind",Drake,2022
+17,Dynamite,25,Adele,2015
+18,Payphone,30,Adele,2021
+19,Deja Vu,Justice,Justin Bieber,2021
+20,We Don't Talk Anymore,Divide,Ed Sheeran,2017
+21,Memories,Justice,Justin Bieber,2021
+22,Out of Time,Music of the Spheres,Coldplay,2021
+23,Too Good at Goodbyes,Sour,Olivia Rodrigo,2021
+24,Peaches,Gloria,Sam Smith,2023
+25,Despues de la Playa,Happier Than Ever,Billie Eilish,2021
+26,Anti-Hero,Hollywood's Bleeding,Post Malone,2019
+27,Side to Side,Map of the Soul: 7,BTS,2020
+28,Rolling in the Deep,Positions,Ariana Grande,2020
+29,Psycho,Harry's House,Harry Styles,2022
+30,Attention,After Hours,The Weeknd,2020
+31,Locked Out of Heaven,Planet Her,Doja Cat,2021
+32,Try,Mercury,Imagine Dragons,2021
+33,Where Are You Now,Un Verano Sin Ti,Bad Bunny,2022
+34,Creepin,Planet Her,Doja Cat,2021
+35,Kiss Me More,Everyday Life,Coldplay,2019
+36,Kill Bill,Map of the Soul: 7,BTS,2020
+37,Late Night Talking,"Honestly, Nevermind",Drake,2022
+38,Traitor,Planet Her,Doja Cat,2021
+39,Low,Justice,Justin Bieber,2021
+40,Diamonds,Planet Her,Doja Cat,2021
+41,Sign of the Times,Positions,Ariana Grande,2020
+42,Believer,Hollywood's Bleeding,Post Malone,2019
+43,Into You,Map of the Soul: 7,BTS,2020
+44,Moscow Mule,Everyday Life,Coldplay,2019
+45,Thank U Next,Music of the Spheres,Coldplay,2021
+46,One Dance,Sour,Olivia Rodrigo,2021
+47,Thunder,Equals,Ed Sheeran,2021
+48,Everything I Wanted,Everyday Life,Coldplay,2019
+49,Starboy,Folklore,Taylor Swift,2020
+50,Butter,Un Verano Sin Ti,Bad Bunny,2022
+51,Left and Right,Mercury,Imagine Dragons,2021
+52,God's Plan,Music of the Spheres,Coldplay,2021
+53,Passionfruit,Music of the Spheres,Coldplay,2021
+54,Physical,Happier Than Ever,Billie Eilish,2021
+55,Stay,25,Adele,2015
+56,Paradise,Music of the Spheres,Coldplay,2021
+57,That's What I Like,Dawn FM,The Weeknd,2022
+58,I'm Not Here to Make Friends,Dawn FM,The Weeknd,2022
+59,Yellow,Gloria,Sam Smith,2023
+60,Unholy,After Hours,The Weeknd,2020
+61,Sunflower,Midnights,Taylor Swift,2022
+62,Don't Start Now,When We All Fall Asleep,Billie Eilish,2019
+63,Favorite Crime,Dawn FM,The Weeknd,2022
+64,Sorry,Jordi,Maroon 5,2021
+65,Perfect,Positions,Ariana Grande,2020
+66,Take My Breath,Un Verano Sin Ti,Bad Bunny,2022
+67,Shivers,Folklore,Taylor Swift,2020
+68,Party,Charlie,Charlie Puth,2022
+69,Rockstar,Hollywood's Bleeding,Post Malone,2019
+70,Save Your Tears,After Hours,The Weeknd,2020
+71,Shape of You,Harry's House,Harry Styles,2022
+72,Gimme,Mercury,Imagine Dragons,2021
+73,Cold Heart,Music of the Spheres,Coldplay,2021
+74,Say So,Planet Her,Doja Cat,2021
+75,Bad Guy,Charlie,Charlie Puth,2022
+76,Super Freak,Un Verano Sin Ti,Bad Bunny,2022
+77,Blinding Lights,Folklore,Taylor Swift,2020
+78,In My Feelings,Map of the Soul: 7,BTS,2020
+79,No Tears Left to Cry,Trustfall,Pink,2023
+80,Hotline Bling,SOS,SZA,2022
+81,Never Gonna Not Dance,Justice,Justin Bieber,2021
+82,Uptown Funk,Positions,Ariana Grande,2020
+83,So What,Harry's House,Harry Styles,2022
+84,Better Now,Mercury,Imagine Dragons,2021
+85,My Universe,After Hours,The Weeknd,2020
+86,Adore You,Justice,Justin Bieber,2021
+87,When I Was Your Man,Positions,Ariana Grande,2020
+88,Therefore I Am,Dawn FM,The Weeknd,2022
+89,Circles,Justice,Justin Bieber,2021
+90,Bad Habits,Future Nostalgia,Dua Lipa,2020
+91,That's Hilarious,Everyday Life,Coldplay,2019
+92,Snooze,Divide,Ed Sheeran,2017
+93,Drivers License,Sour,Olivia Rodrigo,2021
+94,Life Goes On,Midnights,Taylor Swift,2022
+95,Cardigan,Un Verano Sin Ti,Bad Bunny,2022
+96,Natural,Positions,Ariana Grande,2020
+97,As It Was,After Hours,The Weeknd,2020
+98,A Sky Full of Stars,Everyday Life,Coldplay,2019
+99,Heat Waves,24K Magic,Bruno Mars,2016
+100,7 Rings,Sour,Olivia Rodrigo,2021
+101,Dakiti,Charlie,Charlie Puth,2022
+102,I'm Ready,"Honestly, Nevermind",Drake,2022
+103,Love Yourself,Charlie,Charlie Puth,2022
+104,How Long,Map of the Soul: 7,BTS,2020
+105,The Grudge,Harry's House,Harry Styles,2022
+106,Moves Like Jagger,Future Nostalgia,Dua Lipa,2020
+107,Like That,Sour,Olivia Rodrigo,2021
+108,Santa Tell Me,Justice,Justin Bieber,2021
+109,All I Ask,Dawn FM,The Weeknd,2022
+110,Dakiti,Hollywood's Bleeding,Post Malone,2019
+111,The Hills,Equals,Ed Sheeran,2021
+112,Lovely,Un Verano Sin Ti,Bad Bunny,2022
+113,Dangerously,Jordi,Maroon 5,2021
+114,Cover Me in Sunshine,Positions,Ariana Grande,2020
+115,Dangerous Woman,Divide,Ed Sheeran,2017
+116,Dakiti,When We All Fall Asleep,Billie Eilish,2019
+117,Just the Way You Are,Proof,BTS,2022
+118,Cherry,Trustfall,Pink,2023
+119,Cherry,Map of the Soul: 7,BTS,2020
+120,Golden,24K Magic,Bruno Mars,2016
+121,Castle on the Hill,Charlie,Charlie Puth,2022
+122,Radioactive,Planet Her,Doja Cat,2021
+123,Meet Me in the Hallway,Map of the Soul: 7,BTS,2020
+124,Mother,Map of the Soul: 7,BTS,2020
+125,Dangerous Woman,Divide,Ed Sheeran,2017
+126,One More Night,Midnights,Taylor Swift,2022
+127,Dangerously,"Honestly, Nevermind",Drake,2022
+128,Talking to the Moon,When We All Fall Asleep,Billie Eilish,2019
+129,Grenade,Harry's House,Harry Styles,2022
+130,Beautiful People,Future Nostalgia,Dua Lipa,2020
+131,See You Again,25,Adele,2015
+132,The Weekend,Divide,Ed Sheeran,2017
+133,Hello,Future Nostalgia,Dua Lipa,2020
+134,Streets,After Hours,The Weeknd,2020
+135,Get Him Back,Proof,BTS,2022
+136,The Grudge,Map of the Soul: 7,BTS,2020
+137,Holy,Proof,BTS,2022
+138,Falling,Charlie,Charlie Puth,2022
+139,All I Ask,24K Magic,Bruno Mars,2016
+140,Follow You,Harry's House,Harry Styles,2022
+141,Wildest Dreams,24K Magic,Bruno Mars,2016
+142,Send My Love,Mercury,Imagine Dragons,2021
+143,Castle on the Hill,Folklore,Taylor Swift,2020
+144,Santa Tell Me,25,Adele,2015
+145,The Weekend,Justice,Justin Bieber,2021
+146,Dangerously,Proof,BTS,2022
+147,Beautiful People,Map of the Soul: 7,BTS,2020
+148,Ain't Shit,Sour,Olivia Rodrigo,2021
+149,Intentions,Trustfall,Pink,2023
+150,Lonely,Planet Her,Doja Cat,2021
+151,Hit Different,Charlie,Charlie Puth,2022
+152,Falling,24K Magic,Bruno Mars,2016
+153,Castle on the Hill,30,Adele,2021
+154,Golden,Music of the Spheres,Coldplay,2021
+155,Blank Space,Music of the Spheres,Coldplay,2021
+156,Promises,Map of the Soul: 7,BTS,2020
+157,Grenade,Positions,Ariana Grande,2020
+158,Can't Feel My Face,Proof,BTS,2022
+159,All the Stars,Trustfall,Pink,2023
+160,Can't Feel My Face,Proof,BTS,2022
+161,The Weekend,"Honestly, Nevermind",Drake,2022
+162,Dancing With a Stranger,Future Nostalgia,Dua Lipa,2020
+163,When We Were Young,Mercury,Imagine Dragons,2021
+164,Cover Me in Sunshine,Equals,Ed Sheeran,2021
+165,Dangerous Woman,Happier Than Ever,Billie Eilish,2021
+166,Boy With Luv,Equals,Ed Sheeran,2021
+167,Won't Bite,SOS,SZA,2022
+168,Won't Bite,When We All Fall Asleep,Billie Eilish,2019
+169,Bang Bang,Map of the Soul: 7,BTS,2020
+170,Demons,"Honestly, Nevermind",Drake,2022
+171,Blank Space,Map of the Soul: 7,BTS,2020
+172,Bang Bang,Equals,Ed Sheeran,2021
+173,Yonaguni,Un Verano Sin Ti,Bad Bunny,2022
+174,When We Were Young,Equals,Ed Sheeran,2021
+175,To Die For,Jordi,Maroon 5,2021
+176,Ballad of a Homeschooled Girl,Un Verano Sin Ti,Bad Bunny,2022
+177,Dancing With a Stranger,SOS,SZA,2022
+178,All I Ask,Justice,Justin Bieber,2021
+179,Just Like Fire,Hollywood's Bleeding,Post Malone,2019
+180,The Grudge,When We All Fall Asleep,Billie Eilish,2019
+181,Falling,Positions,Ariana Grande,2020
+182,See You Again,25,Adele,2015
+183,Streets,Dawn FM,The Weeknd,2022
+184,She Will Be Loved,Divide,Ed Sheeran,2017
+185,Sensualidad,Divide,Ed Sheeran,2017
+186,Animals,Future Nostalgia,Dua Lipa,2020
+187,DNA,Folklore,Taylor Swift,2020
+188,Meet Me in the Hallway,Harry's House,Harry Styles,2022
+189,Hello,Hollywood's Bleeding,Post Malone,2019
+190,Blood Sweat Tears,Map of the Soul: 7,BTS,2020
+191,Get Him Back,Future Nostalgia,Dua Lipa,2020
+192,Viva la Vida,Dawn FM,The Weeknd,2022
+193,Adventure of a Lifetime,Folklore,Taylor Swift,2020
+194,Lovestory,24K Magic,Bruno Mars,2016
+195,All the Stars,Jordi,Maroon 5,2021
+196,The Weekend,24K Magic,Bruno Mars,2016
+197,Lovely,When We All Fall Asleep,Billie Eilish,2019
+198,Something Just Like This,Happier Than Ever,Billie Eilish,2021
+199,Lovestory,Gloria,Sam Smith,2023
+200,Lovestory,Planet Her,Doja Cat,2021
